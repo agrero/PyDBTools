@@ -1,0 +1,20 @@
+[project]
+name = "pydbtools"
+version = "0.1.0"
+description = "tools for handling pdb files"
+authors = [
+    {name = "agrero"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas (>=2.3.3,<3.0.0)",
+    "biopandas (>=0.5.1,<0.6.0)",
+    "pytest (>=8.4.2,<9.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
